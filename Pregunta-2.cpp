@@ -28,26 +28,28 @@ char codificacionDecodificacion[] = {
 
 // Función para cifrar un mensaje utilizando el cifrado César
 void cifrarMensaje(char* m, int desplazamiento,char* code) {
-
+  
 }
 
 // Función para descifrar un mensaje utilizando el cifrado César
-void descifrarMensaje(char* m, int desplazamiento, char* code) {
-
-
+void descifrarMensaje(char* m, int desplazamiento, char* code, int n) {
+   for(int x = 0; x < n; x++){
+   	 cout << m[x+desplazamiento] << endl;
+   }
 }
 
 int main() {
     char mensaje[100];
-    int d = 0;
+    int d = 0, n = 0;
     cout << "Digite mensaje a cifrar: ";
     cin >> mensaje;
     cout << "Digite desplazamiento: ";
     cin >> d;
     cifrarMensaje(mensaje, d,codificacionDecodificacion);
-    cout <<endl << "Digite mensaje descifrar: ";
+    cout << endl << "Digite mensaje descifrar: ";
     cin >> mensaje;
-    descifrarMensaje(mensaje, d, codificacionDecodificacion);
-
+    cout << "Digite cuantos caracteres tiene el mensaje" << endl;
+    cin >> n;
+    descifrarMensaje(mensaje, d, codificacionDecodificacion, n);
     return 0;
 }
